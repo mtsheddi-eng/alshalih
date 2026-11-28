@@ -208,3 +208,15 @@ html{overscroll-behavior:none}
 .tli{position:relative}.tli i{position:absolute;inset-inline-start:-19px;top:7px;width:8px;height:8px;border-radius:50%;background:var(--apricot)}
 
 .upd{text-decoration:none;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;background:var(--primary-soft);color:var(--primary);border-radius:14px;padding:10px 12px;font:inherit;font-size:14px;margin-bottom:8px}.upd b{margin-inline-start:4px;text-decoration:underline}
+
+.msec{font-size:12.5px;font-weight:700;color:var(--text-2);margin:16px 6px 6px}
+.menu{background:var(--surface);border:1px solid var(--border);border-radius:18px;overflow:hidden}
+.mrow{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;border:0;background:transparent;text-align:start;font:inherit;color:var(--text);text-decoration:none;min-height:56px}
+.mrow+.mrow{border-top:1px solid var(--border)}
+button.mrow:active,a.mrow:active{background:var(--surface-2)}
+.mrow .mi{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;flex:none;background:var(--primary-soft);color:var(--primary);font-size:17px}
+.mrow .mt{display:block;font-size:15px;font-weight:600}.mrow .ms{display:block;font-size:12.5px;color:var(--text-2);margin-top:1px}
+.mrow .mc{color:var(--text-2);flex:none}
+.mrow.static{flex-wrap:wrap}.seg.mini{padding:3px;gap:2px}.seg.mini button{padding:5px 8px;min-height:32px;font-size:13px}
+.back{display:inline-flex;align-items:center;gap:2px;border:0;background:transparent;color:var(--primary);font:inherit;font-size:15px;font-weight:600;padding:4px 0}
+.subt{font-size:22px;font-weight:700;margin:2px 2px 12px}
