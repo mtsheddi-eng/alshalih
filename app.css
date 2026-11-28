@@ -20,17 +20,17 @@ input,select{font:inherit;font-size:16px;color:var(--text)}
 .num{font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
 .app{max-width:480px;margin:0 auto;min-height:100dvh;padding:calc(env(safe-area-inset-top) + 10px) 16px calc(env(safe-area-inset-bottom) + 96px)}
 .top{display:flex;align-items:center;justify-content:space-between;padding:8px 2px 14px}
-.top small{display:block;color:var(--apricot-ink);font-size:13px;font-weight:600}
+.top small{display:block;color:var(--apricot-ink);font-size:12.5px;font-weight:600;line-height:1.3;margin-bottom:3px}
 .brand{display:flex;align-items:center;gap:10px}
 .logo{width:40px;height:40px;border-radius:12px;flex:none;box-shadow:0 4px 10px -6px #4B3C80}
-.top h1{margin:0;font-size:24px;line-height:1.2;font-weight:700}
+.top h1{margin:0;font-size:22px;line-height:1.3;font-weight:700}
 .iconbtn{width:44px;height:44px;border-radius:14px;border:1px solid var(--border);background:var(--surface);display:grid;place-items:center;color:var(--text-2)}
 .top .iconbtn{width:42px;height:42px;border-color:transparent;background:var(--surface-2)}
 .stack{display:flex;flex-direction:column;gap:12px}
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.tile{border:0;text-align:start;border-radius:20px;padding:14px 16px;min-height:92px;display:flex;flex-direction:column;justify-content:space-between}
+.tile{border:0;text-align:start;border-radius:20px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
 .tile small{font-size:13px;font-weight:600;opacity:.92}
-.tile .big{font-size:30px;font-weight:700;line-height:1.1}
+.tile .big{font-size:26px;font-weight:700;line-height:1.1}
 .tile .big .u{font-size:13px;font-weight:500;margin-inline-start:4px}
 .owe{background:var(--primary);color:var(--on-primary)}
 .own{background:color-mix(in srgb,var(--credit-soft) 40%,var(--surface));border:1px solid color-mix(in srgb,var(--credit) 16%,var(--border));color:var(--text-2)}
@@ -63,13 +63,13 @@ input,select{font:inherit;font-size:16px;color:var(--text)}
 .tag.mu{background:var(--surface-2);color:var(--text-2)}
 .tag.pr{background:var(--primary-soft);color:var(--primary)}
 .acts{display:flex;gap:8px;margin-top:8px}
-.funds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.funds .fund:last-child:nth-child(odd){grid-column:span 2}
-.fund{border:0;text-align:start;border-radius:22px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;color:var(--text)}
+.funds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.funds .fund:last-child:nth-child(odd){grid-column:span 2;display:grid;grid-template-columns:1fr auto;column-gap:12px;row-gap:2px}.funds .fund:last-child:nth-child(odd)>*{grid-column:1}.funds .fund:last-child:nth-child(odd) .v{grid-column:2;grid-row:1/4;align-self:center}.funds .fund:last-child:nth-child(odd) .cap{margin-top:0}
+.fund{border:0;text-align:start;border-radius:20px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;color:var(--text)}
 .fund.monthly{background:var(--primary-soft)}.fund.rent,.fund.special{background:var(--apricot-soft)}
-.fund small{color:var(--text-2);font-size:13px}.fund .v{font-size:24px;font-weight:700;line-height:1.2}.fund .v .u{font-size:12px;font-weight:500;margin-inline-start:4px;color:var(--text-2)}
-.fund .cap{font-size:12px;color:var(--text-2);margin-top:6px}.fund .st{font-size:12.5px;margin-top:2px}
-.fh{display:flex;align-items:center;gap:8px;font-weight:600}
-.fi{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;flex:none;background:var(--surface);color:var(--primary)}
+.fund small{color:var(--text-2);font-size:13px}.fund .v{font-size:20px;font-weight:700;line-height:1.2}.fund .v .u{font-size:12px;font-weight:500;margin-inline-start:4px;color:var(--text-2)}
+.fund .cap{font-size:12px;color:var(--text-2);margin-top:4px}.fund .st{font-size:12.5px;margin-top:2px}
+.fh{display:flex;align-items:center;gap:6px;font-weight:600}
+.fi{width:26px;height:26px;border-radius:9px;display:grid;place-items:center;flex:none;background:var(--surface);color:var(--primary)}
 .rent .fi{color:var(--apricot-ink)}.special .fi{color:var(--apricot-ink)}
 .card.fk{border:0}.card.fk.monthly{background:var(--primary-soft)}.card.fk.rent,.card.fk.special{background:var(--apricot-soft)}
 .card.fk h3{color:var(--text)}
