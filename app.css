@@ -25,7 +25,7 @@ input,select{font:inherit;font-size:16px;color:var(--text)}
 .logo{width:40px;height:40px;border-radius:12px;flex:none;box-shadow:0 4px 10px -6px #4B3C80}
 .top h1{margin:0;font-size:22px;line-height:1.3;font-weight:700}
 .iconbtn{width:44px;height:44px;border-radius:14px;border:1px solid var(--border);background:var(--surface);display:grid;place-items:center;color:var(--text-2)}
-.top .iconbtn{width:42px;height:42px;border-color:transparent;background:var(--surface-2)}
+.top .iconbtn{width:40px;height:40px;border-color:transparent;background:var(--surface-2)}
 .stack{display:flex;flex-direction:column;gap:12px}
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .tile{border:0;text-align:start;border-radius:20px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
@@ -220,3 +220,13 @@ button.mrow:active,a.mrow:active{background:var(--surface-2)}
 .mrow.static{flex-wrap:wrap}.seg.mini{padding:3px;gap:2px}.seg.mini button{padding:5px 8px;min-height:32px;font-size:13px}
 .back{display:inline-flex;align-items:center;gap:2px;border:0;background:transparent;color:var(--primary);font:inherit;font-size:15px;font-weight:600;padding:4px 0}
 .subt{font-size:22px;font-weight:700;margin:2px 2px 12px}
+
+.iconbtn{position:relative}.iconbtn.spin svg{animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.dotn{position:absolute;top:8px;inset-inline-end:8px;width:9px;height:9px;border-radius:50%;background:var(--apricot,#F7A77A);box-shadow:0 0 0 2px var(--surface-2)}
+.card.dashed{border:1.5px dashed var(--border);background:transparent;color:var(--text-2);display:flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:600;padding:14px;width:100%}
+.exempt{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.exempt .hint{width:100%}
+.menu .av{width:32px;height:32px;font-size:14px}
+button.row.linkrow{width:100%;text-align:start;font:inherit;color:inherit;background:transparent;border:0}.row+button.row.linkrow,button.row.linkrow+.row{border-top:1px solid var(--border)}
+
+button.tag{border:0;font:inherit;font-size:13px}
+.row.wrap>.acts.full:only-child,.row.wrap>.btn:only-child{width:100%}
