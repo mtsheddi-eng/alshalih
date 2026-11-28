@@ -230,3 +230,6 @@ button.row.linkrow{width:100%;text-align:start;font:inherit;color:inherit;backgr
 
 button.tag{border:0;font:inherit;font-size:13px}
 .row.wrap>.acts.full:only-child,.row.wrap>.btn:only-child{width:100%}
+
+.wa{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:36px;height:36px;padding:0 10px;border-radius:12px;background:#25D3661F;color:#128C4B;text-decoration:none;font-size:13.5px;font-weight:600;flex:none}
+:root[data-theme=dark] .wa{background:#25D36626;color:#4BDB84}
