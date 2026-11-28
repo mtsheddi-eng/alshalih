@@ -65,13 +65,13 @@ input,select{font:inherit;font-size:16px;color:var(--text)}
 .acts{display:flex;gap:8px;margin-top:8px}
 .funds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .fund{border:0;text-align:start;border-radius:22px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;color:var(--text)}
-.fund.monthly{background:var(--primary-soft)}.fund.rent{background:var(--apricot-soft)}
+.fund.monthly{background:var(--primary-soft)}.fund.rent,.fund.special{background:var(--apricot-soft)}
 .fund small{color:var(--text-2);font-size:13px}.fund .v{font-size:24px;font-weight:700;line-height:1.2}.fund .v .u{font-size:12px;font-weight:500;margin-inline-start:4px;color:var(--text-2)}
 .fund .cap{font-size:12px;color:var(--text-2);margin-top:6px}.fund .st{font-size:12.5px;margin-top:2px}
 .fh{display:flex;align-items:center;gap:8px;font-weight:600}
 .fi{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;flex:none;background:var(--surface);color:var(--primary)}
-.rent .fi{color:var(--apricot-ink)}
-.card.fk{border:0}.card.fk.monthly{background:var(--primary-soft)}.card.fk.rent{background:var(--apricot-soft)}
+.rent .fi{color:var(--apricot-ink)}.special .fi{color:var(--apricot-ink)}
+.card.fk{border:0}.card.fk.monthly{background:var(--primary-soft)}.card.fk.rent,.card.fk.special{background:var(--apricot-soft)}
 .card.fk h3{color:var(--text)}
 .bar{height:8px;border-radius:99px;background:var(--surface-2);overflow:hidden;margin-top:8px}
 .bar i{display:block;height:100%;background:var(--primary);border-radius:99px}
