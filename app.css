@@ -556,3 +556,21 @@ svg{stroke-width:1.9}
 .btn.ok-btn{background:color-mix(in srgb,var(--credit) 80%,#fff)}
 :root[data-theme=dark] .btn.ok-btn{background:#2C7D5C}
 .upc{border:1px solid var(--border)}
+.toast .t-act{flex:none;border:0;background:color-mix(in srgb,var(--bg) 18%,transparent);color:inherit;font-weight:700;font-size:13.5px;border-radius:10px;padding:6px 12px;min-height:34px}
+/* ===== الصلاحيات ===== */
+.sw{flex:none;width:46px;height:28px;border-radius:99px;border:0;background:var(--border);position:relative;padding:0;transition:background .2s}
+.sw i{position:absolute;top:3px;inset-inline-start:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0003;transition:inset-inline-start .2s cubic-bezier(.2,.8,.2,1)}
+.sw.on{background:var(--credit)}.sw.on i{inset-inline-start:21px}
+.sw:disabled{opacity:.5}
+.perm-sec{margin-top:10px;padding:10px 14px}
+.perm-h{display:flex;align-items:center;gap:8px;padding:2px 0 8px;border-bottom:1px solid var(--border)}
+.perm-h h3{margin:0;flex:1;font-size:15px}.perm-h .sub{font-size:12px;color:var(--text-2)}
+.perm-row{display:flex;align-items:center;gap:10px;padding:9px 0;min-height:48px}.perm-row+.perm-row{border-top:1px solid var(--border)}
+.perm-row .name{font-size:14px;font-weight:600}.perm-row .sub{font-size:12px;color:var(--text-2);line-height:1.4}
+.perm-row .pk{color:var(--credit);flex:none}
+.row.audit .name{font-size:13.5px;font-weight:600;line-height:1.45;white-space:normal}
+/* سحب وإفلات الدوريات */
+.tl-i.mov{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.tline.dragging .tl-i{transition:transform .18s}
+.tl-i.lift{position:relative;z-index:5;transition:none!important;box-shadow:0 14px 30px -12px #30283F55;border-radius:16px;background:var(--surface)}
+.daw-tip{font-size:12px;color:var(--text-2);text-align:center;margin:6px 0 2px}
