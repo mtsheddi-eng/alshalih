@@ -504,3 +504,55 @@ svg{stroke-width:1.9}
 .mrow2 .n{width:26px;height:26px;border-radius:50%;background:var(--apricot);color:#2B2050;font-weight:700;display:grid;place-items:center;font-size:13px;flex:none;margin-top:10px}
 .mrow2 .chips{margin-top:8px;gap:6px}.chip.sm{min-height:32px;padding:4px 11px;font-size:13px}
 .g-acts{display:flex;align-items:center;gap:8px;margin:4px 0 6px}.g-acts .chip{display:inline-flex;align-items:center;gap:4px}
+/* ===== رمز الريال السعودي (مكوّن موحّد للمبالغ) ===== */
+.mn{display:inline-flex;align-items:baseline;gap:.2em;white-space:nowrap;direction:rtl;unicode-bidi:isolate}
+.mn .sr{font-size:.86em;font-weight:inherit;line-height:1;opacity:.82;transform:translateY(.02em)}
+/* ===== صقل البطاقات (دفعة الريال) ===== */
+/* نصيب المسؤول في قطّته */
+.own-dep{display:flex;align-items:center;gap:12px;padding:12px 14px}
+.od-ic{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;flex:none;background:var(--primary-soft);color:var(--primary)}
+.own-dep .name{font-weight:700;font-size:14.5px}.own-dep .sub{font-size:12.5px;color:var(--text-2);line-height:1.45}
+.od-end{display:flex;flex-direction:column;align-items:flex-end;gap:6px;flex:none}
+.od-end .amt{font-weight:700;font-size:15px}
+.btn.cr-btn{background:var(--credit-soft);color:var(--credit);border:0;min-height:36px;padding:0 12px;border-radius:12px;font-size:13px;font-weight:700;gap:4px}
+/* تأكيد استلام التحويل */
+.card.inc{padding:12px 14px;border-inline-start:3px solid var(--credit)}
+.card.inc>h3{margin:0 0 4px;font-size:13.5px;display:flex;align-items:center;gap:6px}
+.card.inc .cnt{background:var(--credit-soft);color:var(--credit);border-radius:99px;font-size:11.5px;padding:0 7px;line-height:20px;font-weight:700}
+.inc-r{padding:8px 0}.inc-r+.inc-r{border-top:1px solid var(--border)}
+.inc-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.inc-top .name{font-weight:700;font-size:15px}.inc-top .amt{font-weight:700;font-size:17px}
+.inc-sub{font-size:12px;color:var(--text-2);display:flex;gap:4px;flex-wrap:wrap;margin-top:1px}.inc-sub .ref{direction:ltr;unicode-bidi:isolate}
+.inc-acts{display:flex;gap:8px;margin-top:8px}
+.inc-acts .btn{min-height:40px;border-radius:12px;font-size:14px;padding:0 14px;font-weight:700;gap:4px}
+.btn.ok-btn{flex:1;background:var(--credit);color:#fff;border:0}
+:root[data-theme=dark] .btn.ok-btn{background:#2F8F67;color:#fff}
+.btn.no-btn{background:transparent;border:1px solid var(--border);color:var(--text-2);font-weight:600}
+/* المستحقات القادمة */
+.upc{align-items:center}
+.upc-t{font-size:14px;color:var(--text);font-weight:700}
+.upc-s{font-size:12.5px;margin-top:2px}
+.upc-end{display:flex;flex-direction:column;align-items:flex-end;gap:1px;flex:none}
+.upc-end b{font-size:17px;font-weight:700;color:var(--text)}
+.upc-end small{font-size:11.5px;color:var(--text-2)}
+.upc .chev{color:var(--text-2);flex:none}
+/* الدورية عندما تكون عليك: أخضر مزرق مميز (غير لون زر السداد) */
+.daw-card.mine{background:radial-gradient(120% 140% at 0% 0%,#ffffff26 0,transparent 55%),linear-gradient(135deg,#0F6B63,#14897C);color:#fff}
+:root[data-theme=dark] .daw-card.mine{background:radial-gradient(120% 140% at 0% 0%,#ffffff1a 0,transparent 55%),linear-gradient(135deg,#0C4F4A,#126E64);border:1px solid #1E8A7E}
+.daw-card.mine .dc-cd{background:#ffffff26}
+.daw-card.mine .dc-k{background:#FFD66B;color:#3A2A00;border-radius:99px;padding:1px 9px;font-weight:700}
+.daw-card.mine .av{background:#ffffff2e;border-color:#ffffff66}
+/* صناديق الشاليه: نصوص وأرقام متناسقة، أيقونات أخف */
+.fund .fh small{font-size:13px;font-weight:600;color:var(--text)}
+.fund .v{font-size:19px;font-weight:700}
+.fund .st{font-size:12px;color:var(--text-2)}
+.fi{background:transparent;width:22px;height:22px}
+.fi svg{width:17px;height:17px}
+.daw-card.mine .dc-list,.daw-card.mine .dc-more{border-top-color:#ffffff33}.daw-card.mine .dc-row.me .grow::before{background:#fff}
+.inc-acts .btn{width:auto;flex:none}.inc-acts .btn.ok-btn{flex:1 1 auto}
+.own-dep .sub{white-space:normal;overflow:visible;text-overflow:clip}
+.card.inc{border-inline-start:0}
+.card.inc>h3::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--credit);flex:none}
+.btn.ok-btn{background:color-mix(in srgb,var(--credit) 80%,#fff)}
+:root[data-theme=dark] .btn.ok-btn{background:#2C7D5C}
+.upc{border:1px solid var(--border)}
