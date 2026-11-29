@@ -405,3 +405,12 @@ button,a,.nav,.tile,.chip,.btn,.top,.tag{-webkit-user-select:none;user-select:no
 .show.final .show-grid{grid-template-columns:repeat(auto-fit,minmax(min(46%,240px),1fr))}
 .show.final .sg{padding:12px 8px}
 .toast.top{bottom:auto;top:calc(env(safe-area-inset-top) + 12px);animation-name:toastTop}@keyframes toastTop{from{opacity:0;transform:translateY(-14px) scale(.96)}}
+.dc-list{position:relative;z-index:1;margin-top:12px;border-top:1px solid #ffffff2a;padding-top:6px}
+.daw-card.mine .dc-list{border-top-color:#2B205022}
+.dc-row{display:flex;gap:10px;align-items:baseline;font-size:13.5px;padding:5px 0}.dc-row .grow{font-weight:600}
+.dc-row.me .grow::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:#FFBA91;margin-inline-end:6px;vertical-align:2px}
+.daw-card.mine .dc-row.me .grow::before{background:#2B2050}
+.dc-d{flex:none;min-width:116px;opacity:.75;font-size:12.5px}
+.dc-more{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:4px;margin-top:10px;padding-top:9px;border-top:1px solid #ffffff2a;font-size:13px;font-weight:700;opacity:.9}
+.daw-card.mine .dc-more{border-top-color:#2B205022}
+.daw-card>*{position:relative;z-index:1}
