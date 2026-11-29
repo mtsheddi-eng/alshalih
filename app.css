@@ -414,3 +414,80 @@ button,a,.nav,.tile,.chip,.btn,.top,.tag{-webkit-user-select:none;user-select:no
 .dc-more{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:4px;margin-top:10px;padding-top:9px;border-top:1px solid #ffffff2a;font-size:13px;font-weight:700;opacity:.9}
 .daw-card.mine .dc-more{border-top-color:#2B205022}
 .daw-card>*{position:relative;z-index:1}
+
+/* ═══════ نظام التصميم الموحّد (يغلب ما قبله) ═══════
+   أيقونات: 18–20 في الرؤوس، 22 في الشريط السفلي، سماكة 1.9.
+   أزرار الأيقونات: هدف لمس 40px، بدون صناديق ثقيلة.
+   البطاقات: حواف 20، حشوة 12/14، ظل خفيف موحّد. */
+:root{--r-card:20px;--r-ctl:14px;--pad:14px;--gap:12px}
+svg{stroke-width:1.9}
+.stack{gap:var(--gap)}
+/* الرؤوس */
+.top{padding:4px 0 12px}
+.top .brand .logo{width:42px;height:42px;border-radius:13px}
+.top h1{font-size:21px}
+.iconbtn{width:40px;height:40px;border:0;border-radius:12px;background:transparent;color:var(--text-2);display:grid;place-items:center}
+.iconbtn:active{background:var(--surface-2)}
+.top .iconbtn{width:38px;height:38px;background:transparent;border:0}
+.top .iconbtn:hover{background:var(--surface-2)}
+.top>div:last-child{gap:2px!important}
+.badge{top:3px;inset-inline-end:3px;min-width:16px;height:16px;padding:0 4px;font-size:9.5px;box-shadow:0 0 0 2px var(--bg)}
+.dotn{top:7px;inset-inline-end:7px;width:7px;height:7px}
+.iconbtn.x{width:34px;height:34px;border-radius:50%;background:var(--surface-2);color:var(--text-2)}
+.sheet h2{font-size:19px;padding:8px 0 10px}
+/* المساحة الآمنة أعلى الشاشة: شريط ثابت خلف ساعة الجوال */
+.app::before{content:'';position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top);background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);z-index:30;pointer-events:none}
+/* البطاقات المالية */
+.tile{padding:11px 14px;gap:2px;border-radius:var(--r-card);min-height:0}
+.tile small{font-size:12.5px}
+.tile .big{font-size:25px}
+.tile .late{font-size:11px;padding:1px 7px;gap:3px;margin-top:4px;background:#ffffff22}
+.tile.own .late{background:var(--danger-soft);color:var(--danger)}
+/* المستحقات القادمة */
+.upc{border:0;background:var(--surface);box-shadow:var(--shadow);border-radius:var(--r-card);padding:10px 14px;gap:12px;min-height:0}
+.upc-ic{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:var(--apricot-soft);color:var(--apricot-ink);flex:none}
+.upc-t{display:block;font-size:13px;color:var(--text-2);font-weight:600}.upc-t b{color:var(--text);font-size:16px;margin-inline-start:4px}
+.upc-s{display:block;font-size:12.5px;color:var(--text-2);margin-top:1px}
+/* سطور التحويل المختصرة */
+.prow+.prow{border-top:1px solid var(--border)}
+.prow .row{padding:11px 0}.prow .chev{color:var(--text-2);transition:transform .25s;flex:none}.prow .chev.rot{transform:rotate(180deg)}
+.prow-d{padding:0 0 12px;padding-inline-start:46px}.prow-d .why .sub{font-size:13px}
+.card.list>h3{margin-bottom:0}
+/* بطاقة الدورية: أقصر بنفس الشخصية */
+.daw-card{padding:12px 14px;margin:0}
+.dc-main{margin-top:8px;gap:10px}
+.daw-card .av{width:38px;height:38px;font-size:15px}
+.dc-names{font-size:17px}
+.dc-cd{min-width:54px;padding:5px 6px;border-radius:15px}.dc-cd b{font-size:24px}
+.dc-top .dc-more{margin:0;padding:0;border:0;font-size:12px;opacity:.85;display:flex;align-items:center;gap:2px}
+.dc-warn{margin-top:8px}
+/* صناديق الشاليه: أخف وأقصر */
+.fund{padding:10px 12px;border-radius:18px;gap:1px}
+.fund.monthly{background:color-mix(in srgb,var(--primary-soft) 70%,var(--surface))}
+.fund.rent,.fund.special{background:color-mix(in srgb,var(--apricot-soft) 70%,var(--surface))}
+.fund .v{font-size:19px;margin-top:4px}
+.fi{width:24px;height:24px;border-radius:8px;font-size:14px}
+/* الشريط السفلي */
+.nav button{gap:3px;font-size:11.5px}
+.nav button svg{width:22px;height:22px;stroke-width:1.8}
+.nav button.on::after{display:none}
+.nav button.on svg{stroke-width:2.2}
+.nav button.on{color:var(--primary)}
+.nav .plus{width:50px;height:50px;border-radius:17px;margin-top:-20px;box-shadow:0 6px 14px -10px var(--primary)}
+.nav .plus svg{width:26px;height:26px;stroke-width:2.2}
+/* الأزرار والحقول */
+.btn{min-height:48px;border-radius:var(--r-ctl);font-size:15.5px}
+.btn.sm{min-height:38px;border-radius:12px;font-size:14px}
+.input{border-radius:var(--r-ctl)}
+.card{border-radius:var(--r-card)}
+.msec{font-size:12px;letter-spacing:0}
+/* بطاقات الصناديق في «الشاليه»: نفس لغة الرئيسية */
+.card.fk{padding:12px 14px;box-shadow:none}
+.card.fk.monthly{background:color-mix(in srgb,var(--primary-soft) 70%,var(--surface))}
+.card.fk.rent,.card.fk.special{background:color-mix(in srgb,var(--apricot-soft) 70%,var(--surface))}
+.card.fk h3{margin:0 0 6px;align-items:center}
+.fk-m{display:flex;align-items:center;gap:2px;font-size:12.5px;color:var(--text-2);font-weight:600}
+.fk-v{font-size:26px;font-weight:700;line-height:1.2}.fk-v .u{font-size:12.5px;font-weight:500;color:var(--text-2);margin-inline-start:6px}
+.card.fk .bar{height:6px;margin-top:8px}
+.fhero .big{font-size:30px}
+.card.fk .bar{background:var(--surface)}
