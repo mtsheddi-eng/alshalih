@@ -648,3 +648,9 @@ svg{stroke-width:1.9}
 .tl-i.lift{border-radius:18px}
 .dv-bar{direction:rtl}
 .tl-i .tl-d b{color:inherit}
+/* توحيد مقاسات الأيقونات: أزرار الأيقونة 19، وأيقونات الأزرار تتبع حجم خطها */
+.iconbtn svg{width:19px;height:19px}
+.btn svg{width:1.15em;height:1.15em;flex:none}
+/* الآيبان: ما نقصّه أبدًا (يضلل)، يصغر الخط على الشاشات الضيقة ويلتف لو لزم */
+.copy .num.ltr.small{font-size:clamp(11px,3.2vw,14px);white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;line-height:1.35}
+@media (max-width:380px){.tl-av{display:none}}
