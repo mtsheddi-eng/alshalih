@@ -724,3 +724,10 @@ svg{stroke-width:1.9}
 .iconbtn.sm{width:34px;height:34px;flex:none}
 .av.sm{width:30px;height:30px;font-size:12px;flex:none}
 .shop-pick .row{gap:10px}.shop-pick .sr-ic{width:34px;height:34px;font-size:18px}
+/* شريط النواقص في الرئيسية: سطر واحد، والزايد يتلاشى بنعومة */
+.shop-strip{display:flex;align-items:center;gap:10px;width:100%;margin:10px 0 2px;padding:10px 12px;border-radius:18px;border:1px solid color-mix(in srgb,var(--apricot) 50%,var(--border));background:var(--apricot-soft);color:var(--text);font:inherit;text-align:start;cursor:pointer;animation:sheetIn .3s ease-out both;transition:transform .12s}
+.shop-strip:active{transform:scale(.985)}
+.ss-k{flex:none;font-weight:700;font-size:13.5px;color:var(--apricot-ink)}
+.ss-l{flex:1;min-width:0;display:flex;gap:6px;overflow:hidden;white-space:nowrap;-webkit-mask-image:linear-gradient(to left,#000 80%,transparent);mask-image:linear-gradient(to left,#000 80%,transparent)}
+.ss-l span{flex:none;background:var(--surface);border-radius:99px;padding:4px 10px;font-size:13px;font-weight:600}
+.ss-c{flex:none;color:var(--apricot-ink)}
