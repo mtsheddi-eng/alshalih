@@ -89,7 +89,7 @@ input,select{font:inherit;font-size:16px;color:var(--text)}
 .nav .plus{width:58px;height:58px;border-radius:20px;background:var(--primary);color:var(--on-primary);display:grid;place-items:center;margin:-26px auto 0;box-shadow:0 5px 12px -8px var(--primary)}
 /* الورقة المنبثقة */
 .scrim{position:fixed;left:0;right:0;top:var(--vvt,0px);height:var(--vvh,100dvh);z-index:40;background:#0008;display:flex;align-items:flex-end;justify-content:center;animation:fade .2s ease-out;overscroll-behavior:contain}
-.sheet{background:var(--bg);width:100%;max-width:480px;max-height:calc(var(--vvh,100dvh) - env(safe-area-inset-top) - 8px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;border-radius:26px 26px 0 0;padding:0 16px calc(env(safe-area-inset-bottom) + 12px);animation:sheetUp .34s cubic-bezier(.22,1,.36,1);transition:transform .28s cubic-bezier(.22,1,.36,1);will-change:transform}
+.sheet{background:var(--bg);width:100%;max-width:480px;max-height:calc(var(--vvh,100dvh) - env(safe-area-inset-top) - 8px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;border-radius:26px 26px 0 0;padding:0 16px calc(env(safe-area-inset-bottom) + 12px);animation:sheetUp .3s cubic-bezier(.22,1,.36,1);transition:transform .28s cubic-bezier(.22,1,.36,1);will-change:transform}
 .kb .sheet{padding-bottom:12px}
 .grab{width:40px;height:5px;border-radius:9px;background:var(--border);margin:10px auto 4px}
 .sheet h2{margin:0 0 8px;padding:6px 0 8px;font-size:20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:4;background:var(--bg)}
@@ -245,8 +245,8 @@ button.tag{border:0;font:inherit;font-size:13px}
 @keyframes toastIn{from{opacity:0;transform:translateY(14px) scale(.96)}}
 @keyframes pop{0%{transform:scale(.4);opacity:0}60%{transform:scale(1.15)}100%{transform:scale(1)}}
 @keyframes shimmer{to{background-position:-200% 0}}
-.scrim.out{animation:fadeOut .26s ease-in forwards}
-.scrim.out .sheet{animation:sheetDown .26s cubic-bezier(.4,0,1,1) forwards}
+.scrim.out{animation:fadeOut .22s ease-in forwards}
+.scrim.out .sheet{animation:sheetDown .22s cubic-bezier(.4,0,1,1) forwards}
 .sheet-in{animation:sheetIn .22s ease-out}
 .toast .ti{flex:none;font-size:20px;animation:pop .42s .05s both}
 .toast.ok .ti{color:var(--credit)}.toast.err{background:var(--danger-soft);color:var(--danger);box-shadow:none;border:1px solid color-mix(in srgb,var(--danger) 30%,transparent)}
@@ -267,7 +267,7 @@ button,a,.nav,.tile,.chip,.btn,.top,.tag{-webkit-user-select:none;user-select:no
 .chip.on{animation:pop .22s}
 
 /* انتقال الأقسام: تلاشٍ قصير، والشريط السفلي والرأس ثابتين */
-::view-transition-old(root),::view-transition-new(root){animation-duration:.16s;animation-timing-function:ease-out}
+
 .nav{view-transition-name:nav}
 ::view-transition-group(nav){animation:none}
 
@@ -654,3 +654,9 @@ svg{stroke-width:1.9}
 /* الآيبان: ما نقصّه أبدًا (يضلل)، يصغر الخط على الشاشات الضيقة ويلتف لو لزم */
 .copy .num.ltr.small{font-size:clamp(11px,3.2vw,14px);white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;line-height:1.35}
 @media (max-width:380px){.tl-av{display:none}}
+/* دخول القسم: ظهور خفيف بدون تأخير اللمسة (يشتغل على الطبقة المركّبة فقط: opacity/transform) */
+@keyframes pageIn{from{opacity:.0;transform:translateY(6px)}}
+.page{animation:pageIn .18s cubic-bezier(.2,.8,.2,1)}
+@media (prefers-reduced-motion:reduce){.page{animation:none}}
+/* الإشعارات: الورقة نفسها تتحرك، فما نحرّك 40 عنصر معها (كان يثقل الفتح) */
+.note{animation:none}
