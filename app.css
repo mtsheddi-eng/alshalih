@@ -703,7 +703,8 @@ svg{stroke-width:1.9}
 .shop-tags{display:flex;flex-wrap:wrap;gap:6px}
 .shop-tag{display:inline-flex;align-items:center;gap:5px;background:var(--surface-2);border-radius:99px;padding:5px 11px;font-size:13px;font-weight:600}
 .shop-tag.need{background:var(--apricot-soft);color:var(--apricot-ink)}
-.shop-tag i{font-style:normal;width:18px;height:18px;border-radius:50%;background:var(--primary);color:var(--on-primary);font-size:10px;display:grid;place-items:center;font-weight:700}
+.shop-tag i{font-style:normal;width:21px;height:21px;border-radius:50%;background:hsl(var(--h,262) 72% 90%);color:hsl(var(--h,262) 48% 30%);font-size:11.5px;display:grid;place-items:center;font-weight:700;margin-inline-start:2px}
+:root[data-theme=dark] .shop-tag i{background:hsl(var(--h,262) 30% 32%);color:hsl(var(--h,262) 75% 86%)}
 .shop-tag.more{color:var(--text-2)}
 .shop-add{display:flex;gap:8px;margin-bottom:10px}.shop-add .input{flex:1;min-width:0}.shop-add .sa-q{flex:0 0 88px}
 .shop-add .sa-b{flex:0 0 52px;width:52px;padding:0}
@@ -758,7 +759,7 @@ svg{stroke-width:1.9}
 .owe{background:linear-gradient(150deg,#7A66C2 0%,#5B4A94 55%,#4A3B7E 100%);color:#fff;box-shadow:0 14px 28px -14px #4A3B7Eb3,inset 0 1px 0 #ffffff30}
 .owe::after{content:'';position:absolute;inset:0;background:radial-gradient(120% 90% at 100% 0,#ffffff26,transparent 55%);pointer-events:none}
 :root[data-theme=dark] .owe{background:linear-gradient(150deg,#4C3E7E,#2E2650);border:0;box-shadow:inset 0 1px 0 #ffffff1f,0 14px 28px -14px #000c}
-.own{background:radial-gradient(120% 100% at 100% 0,#DDF3E8 0,#FFFFFF 60%);border:0;box-shadow:var(--e1)}
+.own{background:radial-gradient(130% 110% at 100% 0,#CDEEDC 0,#EAF8F0 45%,#FBFEFC 100%);border:0;box-shadow:var(--e1)}
 :root[data-theme=dark] .own{background:radial-gradient(120% 110% at 100% 0,#22493A 0,#1D2D29 65%);box-shadow:var(--e1)}
 .tile.plain{border:0;box-shadow:var(--e1);background:var(--card-bg)}
 .tile .big{letter-spacing:-.5px;font-variant-numeric:tabular-nums}
@@ -790,3 +791,19 @@ svg{stroke-width:1.9}
 .fhero .card,.fhero .exp-box,.fhero details{background:#ffffff1f;box-shadow:none;color:inherit}
 .first-run .fr-list{margin:8px 0 6px;padding:0 18px 0 0;display:grid;gap:4px;font-size:14px;color:var(--text-2);line-height:1.6}
 .first-run .fr-list b{color:var(--text)}
+/* ألوان الأعضاء: درجة ثابتة لكل عضو، هادئة في الوضعين، وما تغلب ألوان البطاقات الملوّنة */
+.av:where([style*="--h"]){background:hsl(var(--h) 72% 93%);color:hsl(var(--h) 48% 34%)}
+:root[data-theme=dark] .av:where([style*="--h"]){background:hsl(var(--h) 28% 27%);color:hsl(var(--h) 75% 83%)}
+
+/* اختيار الشهر بالعربي */
+.mpick{display:flex;align-items:center;gap:8px;background:var(--card-bg);box-shadow:var(--e1);border-radius:16px;padding:6px}
+.mpick b{flex:1;text-align:center;font-size:16px}
+.mpick button{all:unset;cursor:pointer;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--surface-2);color:var(--text)}
+.mpick button:disabled{opacity:.35;cursor:default}
+.input.ro{display:flex;align-items:center;color:var(--text-2);background:var(--surface-2);cursor:default}
+/* الصور الشخصية */
+.av{overflow:hidden}
+.av .av-ph{width:100%;height:100%;object-fit:cover;display:block;border-radius:50%}
+.av.xl{width:84px;height:84px;font-size:32px}
+.photo-pick{display:flex;flex-direction:column;align-items:center;gap:10px;margin-bottom:12px}
+.photo-pick .acts{justify-content:center}
