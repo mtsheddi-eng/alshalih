@@ -816,3 +816,4 @@ svg{stroke-width:1.9}
 .crop-zoom{display:flex;align-items:center;gap:10px;width:260px;color:var(--text-2)}
 .crop-zoom input{flex:1;accent-color:var(--primary)}
 .crop .acts{width:100%}
+.sticky.in-form{background:var(--surface);box-shadow:0 -10px 10px -8px var(--surface);margin:8px -16px -12px;padding:10px 16px 12px;border-radius:0 0 var(--r-card,20px) var(--r-card,20px);bottom:calc(-1 * (env(safe-area-inset-bottom) + 12px))}.kb .sticky.in-form{bottom:0}
