@@ -817,3 +817,4 @@ svg{stroke-width:1.9}
 .crop-zoom input{flex:1;accent-color:var(--primary)}
 .crop .acts{width:100%}
 .sticky.in-form{background:var(--surface);box-shadow:0 -10px 10px -8px var(--surface);margin:8px -16px -12px;padding:10px 16px 12px;border-radius:0 0 var(--r-card,20px) var(--r-card,20px);bottom:calc(-1 * (env(safe-area-inset-bottom) + 12px))}.kb .sticky.in-form{bottom:0}
+.note.tap{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .12s}.note.tap:active{transform:scale(.985);opacity:.85}.linkbtn.inl{display:inline;width:auto;min-height:0;padding:0 4px;font-size:13px}
