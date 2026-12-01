@@ -807,3 +807,12 @@ svg{stroke-width:1.9}
 .av.xl{width:84px;height:84px;font-size:32px}
 .photo-pick{display:flex;flex-direction:column;align-items:center;gap:10px;margin-bottom:12px}
 .photo-pick .acts{justify-content:center}
+.top .brand .logo.me-ph{border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--surface),0 4px 12px -6px #4B3C80}
+/* قص الصورة الشخصية */
+.crop{display:flex;flex-direction:column;align-items:center;gap:12px;margin-bottom:14px}
+.crop-box{position:relative;overflow:hidden;border-radius:24px;background:#000;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.crop-box img{position:absolute;left:0;top:0;max-width:none;pointer-events:none;-webkit-user-drag:none}
+.crop-ring{position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 999px #000000a6;outline:2px solid #ffffffcc;outline-offset:-2px;pointer-events:none}
+.crop-zoom{display:flex;align-items:center;gap:10px;width:260px;color:var(--text-2)}
+.crop-zoom input{flex:1;accent-color:var(--primary)}
+.crop .acts{width:100%}
