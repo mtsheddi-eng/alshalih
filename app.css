@@ -788,3 +788,5 @@ svg{stroke-width:1.9}
 .fhero .sub,.fhero small,.fhero .big .u{color:inherit;opacity:.85}
 .fhero .tag,.fhero .chip{background:#ffffff2b;color:inherit}
 .fhero .card,.fhero .exp-box,.fhero details{background:#ffffff1f;box-shadow:none;color:inherit}
+.first-run .fr-list{margin:8px 0 6px;padding:0 18px 0 0;display:grid;gap:4px;font-size:14px;color:var(--text-2);line-height:1.6}
+.first-run .fr-list b{color:var(--text)}
