@@ -857,3 +857,22 @@ svg{stroke-width:1.9}
 .btn.act-pri{width:100%;min-height:42px;border-radius:12px;font-size:14px;font-weight:700}
 .all-clear{display:flex;align-items:center;gap:8px;border-radius:16px;padding:12px 14px;background:var(--credit-soft);color:var(--credit);font-size:14px;font-weight:600}
 .funds-rail .fund{width:150px;min-height:104px}
+.act-k{display:flex;align-items:center;gap:8px}
+.act-new{font-size:11px;font-weight:700;background:var(--apricot);color:var(--on-apricot);border-radius:8px;padding:1px 8px;line-height:18px;flex:none}
+.act.t-fund{background:linear-gradient(160deg,var(--primary-soft),color-mix(in srgb,var(--primary-soft) 55%,var(--surface)));box-shadow:var(--shadow),inset 0 0 0 1px color-mix(in srgb,var(--primary) 45%,transparent)}
+.act.t-fund .act-k{color:var(--primary)}
+.act.t-fund .act-m .name{font-size:16px;font-weight:700}
+:root[data-theme=dark] .act.t-fund{background:linear-gradient(160deg,#3A2F60,#2A2245)}
+.fund .mine{display:block;font-size:12px;font-weight:700;color:var(--apricot-ink);margin-top:2px}
+.fund .mine .d{display:block;font-weight:500;font-size:11.5px}
+.nudge-x{margin-inline-end:4px}
+.funds-rail .fund.wide{width:auto;min-width:150px;max-width:calc(100vw - 72px)}
+.fund.wide .mine,.fund.wide .st{white-space:nowrap}
+.act-late{font-size:11px;font-weight:700;background:var(--danger-soft);color:var(--danger);border-radius:8px;padding:1px 7px;margin-inline-start:6px}
+.act.t-fund .act-k{color:var(--text)}
+.act.t-fund .act-m .sub{color:var(--text-2)}
+.act.t-fund.f-rent{background:linear-gradient(160deg,var(--apricot-soft),color-mix(in srgb,var(--apricot-soft) 55%,var(--surface)));box-shadow:var(--shadow),inset 0 0 0 1px color-mix(in srgb,var(--apricot) 60%,transparent)}
+.act.t-fund.f-special{background:linear-gradient(160deg,var(--pending-soft),color-mix(in srgb,var(--pending-soft) 55%,var(--surface)));box-shadow:var(--shadow),inset 0 0 0 1px color-mix(in srgb,var(--pending) 45%,transparent)}
+:root[data-theme=dark] .act.t-fund.f-rent{background:linear-gradient(160deg,#5A3A2E,#3A2622)}
+:root[data-theme=dark] .act.t-fund.f-special{background:linear-gradient(160deg,#55431C,#3A2F17)}
+.fund .mine.owes{color:var(--primary)}
