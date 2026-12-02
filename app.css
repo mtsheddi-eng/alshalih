@@ -876,3 +876,5 @@ svg{stroke-width:1.9}
 :root[data-theme=dark] .act.t-fund.f-rent{background:linear-gradient(160deg,#5A3A2E,#3A2622)}
 :root[data-theme=dark] .act.t-fund.f-special{background:linear-gradient(160deg,#55431C,#3A2F17)}
 .fund .mine.owes{color:var(--primary)}
+/* قطّة الكهرباء وأي قطّة خاصة: ذهبي، نفس لون بطاقتها في «يحتاج منك» */
+.fund.special .fi,.card.fk.special .fi,.fhero.special .fi{background:linear-gradient(150deg,#F6D27A,#D9A531);color:#4A3505;box-shadow:0 6px 12px -6px #D9A531}
