@@ -879,9 +879,8 @@ svg{stroke-width:1.9}
 /* قطّة الكهرباء وأي قطّة خاصة: ذهبي، نفس لون بطاقتها في «يحتاج منك» */
 .fund.special .fi,.card.fk.special .fi,.fhero.special .fi{background:linear-gradient(150deg,#F6D27A,#D9A531);color:#4A3505;box-shadow:0 6px 12px -6px #D9A531}
 /* العلامة المائية أسفل الرئيسية */
-.home-wm{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 96px);width:min(62vw,250px);display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--text);opacity:0;transition:opacity .3s;pointer-events:none;z-index:0}
+.home-wm{position:fixed;left:50%;transform:translateX(-50%);top:0;width:200px;display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--text);opacity:0;transition:opacity .3s;pointer-events:none;z-index:0}
 .home-wm.on{opacity:.07}
 .home-wm svg{width:100%;height:auto;display:block}
-.home-wm span{font-size:18px;font-weight:700;text-align:center;width:100%;letter-spacing:0}
+.home-wm span{font-size:17px;font-weight:700;text-align:center;width:100%;letter-spacing:0}
 .stack.home>*{position:relative;z-index:1}
-@media (max-height:640px){.home-wm{display:none}}
