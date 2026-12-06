@@ -988,3 +988,17 @@ svg{stroke-width:1.9}
   .d2-stage{flex:1.7}
   .d2-side{flex:1;justify-content:center;border-inline-start:1px solid #ffffff1f;padding-inline-start:3vmin}
 }
+
+/* ───────── ليلة الدورية ───────── */
+.daw-card.tonight{background:radial-gradient(120% 120% at 100% 0%,#FFBA9166 0,transparent 55%),linear-gradient(140deg,#7A2E5C,#4B3C80 55%,#2E2650);color:#fff;box-shadow:0 18px 40px -16px #F79A6Aaa}
+.dn-glow{position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent,#FFBA9133,transparent 30%);animation:dnSpin 7s linear infinite;pointer-events:none}
+@keyframes dnSpin{to{transform:rotate(1turn)}}
+.daw-card.tonight .dc-k{font-weight:800}
+.daw-card.tonight .dc-cd b{font-size:30px;animation:land .6s cubic-bezier(.34,1.56,.64,1) both}
+.dn-who{position:relative;z-index:1;display:flex;align-items:center;gap:10px;margin-top:10px;padding:8px 10px;border-radius:16px;background:#00000026}
+.dn-faces{display:flex;padding-inline-start:8px}
+.dn-faces .av{width:30px;height:30px;font-size:12px;margin-inline-start:-8px;animation:pop .35s both;box-shadow:0 0 0 2px #00000033}
+.dn-faces .av.more{background:#ffffff33;font-weight:700}
+.dn-who b{display:block;font-size:14px}.dn-who small{font-size:12px;opacity:.85}
+@media (prefers-reduced-motion:reduce){.dn-glow{animation:none}}
+.daw-card.tonight>*:not(.dn-glow){position:relative;z-index:1}
