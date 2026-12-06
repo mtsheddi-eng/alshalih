@@ -1002,3 +1002,113 @@ svg{stroke-width:1.9}
 .dn-who b{display:block;font-size:14px}.dn-who small{font-size:12px;opacity:.85}
 @media (prefers-reduced-motion:reduce){.dn-glow{animation:none}}
 .daw-card.tonight>*:not(.dn-glow){position:relative;z-index:1}
+
+/* ───────── تسجيل القطّة: مبلغ كبير واختيار بالصور ───────── */
+.field.amt-hero{text-align:center;margin:6px 0 16px}
+.field.amt-hero label{display:block;text-align:center;font-size:13px;color:var(--text-2)}
+.amt-in{display:flex;align-items:center;justify-content:center;gap:8px;border-bottom:2px solid var(--border);padding:2px 0 6px;margin:0 auto;max-width:260px;transition:border-color .2s}
+.amt-in:focus-within{border-color:var(--primary)}
+.amt-in .input.money{border:0;background:none;box-shadow:none;font-size:44px;font-weight:700;text-align:center;padding:0;min-height:60px;width:100%;outline:none}
+.amt-in .sr{font-size:28px;color:var(--text-2);flex:none}
+.amt-in .sr svg{width:28px;height:28px}
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 6px;margin-top:6px}
+.pface{border:0;background:none;font:inherit;color:var(--text);display:flex;flex-direction:column;align-items:center;gap:4px;padding:4px 0;min-height:44px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.pav{position:relative;display:block}
+.pface .av{width:52px;height:52px;font-size:19px;opacity:.42;filter:grayscale(.6);transition:opacity .18s,filter .18s,transform .18s,box-shadow .18s}
+.pface.on .av{opacity:1;filter:none;box-shadow:0 0 0 3px var(--primary);transform:scale(1.04)}
+.pface:active .av{transform:scale(.94)}
+.pchk{position:absolute;bottom:-2px;inset-inline-end:-4px;width:22px;height:22px;border-radius:50%;background:var(--primary);color:var(--on-primary);display:grid;place-items:center;font-size:12px;box-shadow:0 0 0 2px var(--surface);animation:pop .25s both}
+.pname{font-size:12.5px;font-weight:600;line-height:1.2;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:.6}
+.pface.on .pname{opacity:1}
+.pshare{font-size:12px;font-weight:700;color:var(--primary);min-height:16px}
+.pshare.off{color:transparent}
+.pshare .sr svg{width:11px;height:11px}
+
+/* ───────── السداد خطوة خطوة ───────── */
+.pay-prog{display:flex;gap:6px;margin:-4px 0 14px}
+.pay-prog i{flex:1;height:5px;border-radius:3px;background:var(--border);transition:background .3s}
+.pay-prog i.done{background:var(--credit)}.pay-prog i.on{background:var(--primary)}
+.pay-one{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;border-radius:var(--r-card);background:var(--surface);box-shadow:var(--shadow),inset 0 0 0 1px var(--border);padding:20px 16px 14px;animation:onbRise .35s cubic-bezier(.2,.8,.2,1) both}
+.pay-one .av.big{width:76px;height:76px;font-size:28px}
+.pay-to{font-size:20px;font-weight:700}
+.pay-amt{font-size:38px;font-weight:800;line-height:1.1}
+.pay-amt .sr svg{width:26px;height:26px}
+.pay-why{width:100%;text-align:start}
+.pay-one .pay-acts{width:100%;margin-top:4px}
+.btn.pay-go{width:100%;min-height:52px;border-radius:16px;font-size:17px;font-weight:700;gap:8px}
+.pay-more{width:100%;display:flex;flex-direction:column;gap:8px;text-align:start}
+.pay-next{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+.pay-next small{color:var(--text-2);font-size:12.5px}
+.pay-next .pn{display:flex;align-items:center;gap:6px;background:var(--surface);border-radius:99px;padding:4px 10px 4px 4px;font-size:13px;box-shadow:inset 0 0 0 1px var(--border)}
+.pay-next .pn .av{width:26px;height:26px;font-size:11px}
+.pay-ok{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;padding:40px 10px}
+.pok-c{width:84px;height:84px;border-radius:50%;background:var(--credit);color:#fff;display:grid;place-items:center;font-size:42px;animation:onbPop .45s cubic-bezier(.2,.8,.2,1) both;box-shadow:0 0 0 0 var(--credit);animation:onbPop .45s cubic-bezier(.2,.8,.2,1) both,pokRing 1.1s .2s ease-out}
+@keyframes pokRing{from{box-shadow:0 0 0 0 color-mix(in srgb,var(--credit) 55%,transparent)}to{box-shadow:0 0 0 28px transparent}}
+.pay-ok b{font-size:18px}.pay-ok small{color:var(--text-2)}
+
+/* ───────── صفحة القطّة: شبكة صور المسددين ───────── */
+.fbar{height:6px;border-radius:3px;background:var(--border);overflow:hidden;margin:2px 0 12px}
+.fbar i{display:block;height:100%;border-radius:3px;background:var(--credit);transition:width .5s}
+.fgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 6px}
+.fface{display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;min-width:0}
+.fface .av{width:50px;height:50px;font-size:18px;transition:opacity .2s}
+.fface.cr .av{box-shadow:0 0 0 3px var(--credit)}
+.fface.pd .av{box-shadow:0 0 0 3px var(--pending);opacity:.85}
+.fface.dg .av{box-shadow:0 0 0 3px var(--danger);opacity:.45;filter:grayscale(.7)}
+.fface.mu .av{opacity:.4;filter:grayscale(.8)}
+.fface .pname{opacity:1;font-size:12px}
+.fface.dg .pname,.fface.mu .pname{opacity:.7}
+.fsub{font-size:11.5px;font-weight:700;color:var(--text-2)}
+.fface.cr .fsub{color:var(--credit)}.fface.dg .fsub{color:var(--danger)}.fface.pd .fsub{color:var(--pending)}
+.fsub .sr svg{width:10px;height:10px}
+.pchk.ok{background:var(--credit);color:#fff}
+
+/* ───────── جدول الدورية بشكل صورة الجدول ───────── */
+.tl-i{padding:10px 12px;min-height:72px}
+.tl-d{width:52px;height:52px;border-radius:15px;background:var(--apricot-soft);color:var(--apricot-ink)}
+.tl-d b{font-size:21px}.tl-d span{color:inherit;opacity:.8}
+.tl-names{font-size:16px;font-weight:700}
+.tl-av .av{width:42px;height:42px;font-size:16px;box-shadow:0 0 0 2px var(--surface)}.tl-av .av+.av{margin-inline-start:-12px}
+.tl-i.next{background:linear-gradient(135deg,#FFC9A8,#FFBA91);border-color:transparent;color:#2B2050;box-shadow:0 14px 30px -16px #F79A6A}
+.tl-i.next .tl-d{background:#2B2050;color:#FFBA91}.tl-i.next .tl-d span{color:#FFBA91cc}
+.tl-i.next .sub,.tl-i.next .tl-next{color:#2B2050b0}
+.tl-i.next .tl-av .av{box-shadow:0 0 0 2px #FFBA91}
+.tl-i.done .tl-av{opacity:.55;filter:grayscale(.5)}
+.tl-i.done .tl-d{background:var(--surface-2)}
+
+/* ───────── النواقص مربعات ───────── */
+.shop-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.shop-row{flex-direction:column;align-items:stretch;text-align:center;gap:8px;padding:14px 10px 10px;border-radius:20px;position:relative}
+.shop-row>.grow{flex:none}
+.shop-row .name{justify-content:center}
+.sr-icw{position:relative;align-self:center;display:block}
+.sr-ic{width:56px;height:56px;border-radius:18px;font-size:30px;margin:0 auto}
+.sr-who{position:absolute;bottom:-6px;inset-inline-end:-10px;width:28px;height:28px;font-size:11px;box-shadow:0 0 0 2px var(--surface);animation:pop .3s both}
+.shop-row .sr-b{width:100%;justify-content:center}
+.shop-row.mine .sr-b{flex:1}
+.shop-row:has(.sr-b+.iconbtn){}
+.shop-row>.iconbtn{position:absolute;top:6px;inset-inline-start:6px}
+.shop-row.mine>.iconbtn{position:absolute;top:6px;inset-inline-start:6px}
+.sr-new{align-self:center}
+.shop-row.bought{flex-direction:column}
+
+/* ───────── الإشعارات بصور أصحابها ───────── */
+.ni.who{position:relative;background:none;width:42px;height:42px;flex:none}
+.ni.who .av{width:42px;height:42px;font-size:16px}
+.ni.who i{position:absolute;bottom:-3px;inset-inline-end:-5px;width:20px;height:20px;border-radius:50%;background:var(--surface-2);color:var(--primary);display:grid;place-items:center;font-size:11px;box-shadow:0 0 0 2px var(--surface)}
+.ni.who i svg{width:12px;height:12px}
+
+/* ───────── صفحة الدخول ───────── */
+.welcome{position:relative;overflow:hidden;background:radial-gradient(90% 60% at 50% 0%,color-mix(in srgb,var(--primary) 22%,transparent),transparent 70%),var(--bg)}
+.welcome::after{content:'';position:absolute;inset:auto -20% -30% -20%;height:55%;background:radial-gradient(closest-side,color-mix(in srgb,var(--apricot) 16%,transparent),transparent);pointer-events:none}
+.welcome>*{position:relative;z-index:1}
+.welcome img{width:116px;border-radius:28px;box-shadow:0 22px 50px -16px var(--primary);animation:onbPop .55s .05s cubic-bezier(.2,.8,.2,1) both,onbFloat 3.4s 1s ease-in-out infinite}
+.welcome h1{font-size:42px;margin:20px 0 0;animation:onbRise .5s .15s both}
+.welcome p{animation:onbRise .5s .25s both;font-size:16px}
+.welcome .auth{background:var(--surface);border-radius:22px;padding:16px;box-shadow:var(--shadow),inset 0 0 0 1px var(--border);animation:onbRise .5s .35s both}
+.welcome .auth .hint{line-height:1.7}
+.auth-load{display:flex;align-items:center;justify-content:center;gap:10px;padding:8px;color:var(--text-2)}
+.auth-load i{width:18px;height:18px;border-radius:50%;border:2px solid var(--border);border-top-color:var(--primary);animation:authSpin .8s linear infinite}
+@keyframes authSpin{to{transform:rotate(1turn)}}
+@media (prefers-reduced-motion:reduce){.welcome img,.welcome h1,.welcome p,.welcome .auth{animation:none}}
+.note .ni.who,.note.imp .ni.who{background:none!important;box-shadow:none!important;overflow:visible}
