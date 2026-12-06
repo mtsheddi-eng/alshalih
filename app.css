@@ -1127,3 +1127,7 @@ button.sr-q{border:0;font:inherit;font-size:11.5px;font-weight:600;cursor:pointe
 .qstep.sm button{width:32px;height:32px;font-size:17px;border-radius:10px}
 .qstep.sm b{min-width:22px;font-size:15px}
 .shop-tip{margin:-2px 0 10px;font-size:12px}
+/* نافذة «جديد»: نفس الطول في كل التبويبات (قطّة، للشاليه، فاتورة، نواقص) بدل ما تكبر وتصغر */
+.sheet.tall{height:calc(var(--vvh,100dvh) - env(safe-area-inset-top) - 8px);display:flex;flex-direction:column}
+.sheet.tall>.sheet-in{flex:1;display:flex;flex-direction:column}
+.sheet.tall>.sheet-in>.sticky{margin-top:auto}
