@@ -94,7 +94,6 @@ input,select{font:inherit;font-size:16px;color:var(--text)}
 .grab{width:40px;height:5px;border-radius:9px;background:var(--border);margin:10px auto 4px}
 .sheet h2{margin:0 0 8px;padding:6px 0 8px;font-size:20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:4;background:var(--bg)}
 @keyframes up{from{transform:translateY(40px);opacity:.6}}@keyframes fade{from{opacity:0}}
-@media (prefers-reduced-motion:reduce){.sheet,.scrim{animation:none}}
 .field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
 .field label{font-size:13px;font-weight:600;color:var(--text-2)}
 .input{width:100%;border:1px solid var(--border);background:var(--surface);border-radius:14px;padding:12px 14px;min-height:48px}
@@ -287,7 +286,6 @@ button,a,.nav,.tile,.chip,.btn,.top,.tag{-webkit-user-select:none;user-select:no
 .skel{padding:calc(env(safe-area-inset-top) + 16px) 16px;max-width:480px;margin:0 auto}
 .skel i{display:block;border-radius:18px;background:linear-gradient(90deg,var(--surface-2) 25%,color-mix(in srgb,var(--surface-2) 55%,var(--bg)) 50%,var(--surface-2) 75%);background-size:200% 100%;animation:shimmer 1.3s linear infinite}
 .skel .r{display:flex;gap:10px;margin-bottom:12px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
 .tile .late{display:inline-flex;align-items:center;gap:4px;align-self:flex-start;font-size:12px;font-weight:700;background:#ffffff26;border-radius:99px;padding:2px 8px}
 
@@ -657,7 +655,6 @@ svg{stroke-width:1.9}
 /* دخول القسم: ظهور خفيف بدون تأخير اللمسة (يشتغل على الطبقة المركّبة فقط: opacity/transform) */
 @keyframes pageIn{from{opacity:.0;transform:translateY(6px)}}
 .page{animation:pageIn .18s cubic-bezier(.2,.8,.2,1)}
-@media (prefers-reduced-motion:reduce){.page{animation:none}}
 /* الإشعارات: الورقة نفسها تتحرك، فما نحرّك 40 عنصر معها (كان يثقل الفتح) */
 .note{animation:none}
 
@@ -829,7 +826,6 @@ svg{stroke-width:1.9}
 .rail-hint{font-size:12px;color:var(--primary);font-weight:600;white-space:nowrap}
 .nudge-x{display:inline-block;animation:railNudge 1.4s ease-in-out infinite}
 @keyframes railNudge{0%,100%{transform:translateX(0)}50%{transform:translateX(-6px)}}
-@media (prefers-reduced-motion:reduce){.nudge-x{animation:none}}
 .rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px 16px 6px;margin:0 -16px;scroll-padding:0 16px;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
 .rail::-webkit-scrollbar{display:none}
 .rail>*{scroll-snap-align:start;flex:none}
@@ -905,7 +901,6 @@ svg{stroke-width:1.9}
 @keyframes onbFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 .onb-wave{display:inline-block;transform-origin:70% 80%;animation:onbWave 1.6s .4s ease-in-out 2}
 @keyframes onbWave{0%,100%{transform:rotate(0)}25%{transform:rotate(14deg)}75%{transform:rotate(-8deg)}}
-@media (prefers-reduced-motion:reduce){.onb-icon,.onb-wave,.onb-step,.onb-notif{animation:none!important}}
 .onb-box{width:100%;box-sizing:border-box;margin-top:8px;border-radius:20px;background:var(--surface);box-shadow:var(--shadow),inset 0 0 0 1px var(--border);padding:14px 16px;text-align:right;display:flex;flex-direction:column;gap:12px}
 .onb-box>b{font-size:15px}
 .onb-box small{font-size:12.5px;color:var(--text-2)}
@@ -1000,7 +995,6 @@ svg{stroke-width:1.9}
 .dn-faces .av{width:30px;height:30px;font-size:12px;margin-inline-start:-8px;animation:pop .35s both;box-shadow:0 0 0 2px #00000033}
 .dn-faces .av.more{background:#ffffff33;font-weight:700}
 .dn-who b{display:block;font-size:14px}.dn-who small{font-size:12px;opacity:.85}
-@media (prefers-reduced-motion:reduce){.dn-glow{animation:none}}
 .daw-card.tonight>*:not(.dn-glow){position:relative;z-index:1}
 
 /* ───────── تسجيل القطّة: مبلغ كبير واختيار بالصور ───────── */
@@ -1110,7 +1104,6 @@ svg{stroke-width:1.9}
 .auth-load{display:flex;align-items:center;justify-content:center;gap:10px;padding:8px;color:var(--text-2)}
 .auth-load i{width:18px;height:18px;border-radius:50%;border:2px solid var(--border);border-top-color:var(--primary);animation:authSpin .8s linear infinite}
 @keyframes authSpin{to{transform:rotate(1turn)}}
-@media (prefers-reduced-motion:reduce){.welcome img,.welcome h1,.welcome p,.welcome .auth{animation:none}}
 .note .ni.who,.note.imp .ni.who{background:none!important;box-shadow:none!important;overflow:visible}
 button.sr-q{border:0;font:inherit;font-size:11.5px;font-weight:600;cursor:pointer;min-height:24px}
 .shop-row.need button.sr-q:not(:empty){color:var(--text-2)}
@@ -1131,3 +1124,83 @@ button.sr-q{border:0;font:inherit;font-size:11.5px;font-weight:600;cursor:pointe
 .sheet.tall{height:calc(var(--vvh,100dvh) - env(safe-area-inset-top) - 8px);display:flex;flex-direction:column}
 .sheet.tall>.sheet-in{flex:1;display:flex;flex-direction:column}
 .sheet.tall>.sheet-in>.sticky{margin-top:auto}
+
+/* ═════════ الحركة والسلاسة (تشتغل دايم، حتى مع «تقليل الحركة») ═════════ */
+:root{--spring:cubic-bezier(.32,1.28,.48,1);--glide:cubic-bezier(.22,1,.36,1)}
+/* ١) التنقّل بين الصفحات: انزلاق باتجاه التبويب */
+@keyframes pgFwd{from{opacity:0;transform:translateX(-34px)}to{opacity:1;transform:none}}
+@keyframes pgBack{from{opacity:0;transform:translateX(34px)}to{opacity:1;transform:none}}
+@keyframes pgIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.page{animation:pgIn .42s var(--glide) both}
+.page.pg-fwd{animation:pgFwd .44s var(--glide) both}
+.page.pg-back{animation:pgBack .44s var(--glide) both}
+/* مؤشر الشريط السفلي ينزلق للتبويب */
+.nav .in{position:relative}
+.nav-ind{position:absolute;top:2px;height:48px;width:56px;border-radius:16px;background:var(--primary-soft);inset-inline-start:calc(var(--slot) * 20% + 10% - 28px);transition:inset-inline-start .55s var(--spring);pointer-events:none}
+.nav button{position:relative;z-index:1}
+.nav button.on svg{animation:navPop .5s var(--spring)}
+@keyframes navPop{0%{transform:scale(.7) translateY(4px)}60%{transform:scale(1.18) translateY(-2px)}100%{transform:none}}
+/* ٢) النوافذ: الصفحة ورا تصغر وتغمق، والنافذة تطلع بنبضة */
+.app{transition:transform .5s var(--glide),filter .5s var(--glide),border-radius .5s var(--glide);transform-origin:50% 0}
+.app.behind{transform:scale(.93) translateY(14px);filter:brightness(.62) saturate(.9);border-radius:26px;overflow:hidden}
+.scrim{animation:fade .38s ease-out;background:#000a}
+@keyframes sheetUp{0%{transform:translateY(100%)}100%{transform:none}}
+.sheet{animation:sheetUp .58s var(--spring)}
+.scrim.out{animation:fadeOut .32s ease-in forwards}
+.scrim.out .sheet{animation:sheetDown .32s cubic-bezier(.5,0,.75,.2) forwards}
+.sheet-in>*{animation:rise .5s var(--glide) both}
+.sheet-in>*:nth-child(2){animation-delay:.04s}.sheet-in>*:nth-child(3){animation-delay:.08s}.sheet-in>*:nth-child(4){animation-delay:.12s}.sheet-in>*:nth-child(5){animation-delay:.16s}.sheet-in>*:nth-child(6){animation-delay:.2s}.sheet-in>*:nth-child(7){animation-delay:.24s}.sheet-in>*:nth-child(n+8){animation-delay:.28s}
+.sheet-in>h2{animation:none}
+/* ٣) إحساس الضغط */
+button,.daw-card,.act,.fund,.tl-i,.note,.shop-row,.card.linkcard,.tile,.upc,[role=button]{transition:transform .22s var(--spring),box-shadow .2s,background-color .2s,opacity .2s}
+button:not(:disabled):active,.daw-card:active,.fund:active,.tl-i:active,.note.tap:active,.card.linkcard:active,.tile:active,.upc:active{transform:scale(.965);transition-duration:.1s}
+.btn:not(:disabled):active{transform:scale(.95)}
+.nav button:not(:disabled):active{transform:none}
+.act:active{transform:scale(.985)}
+/* ٤) القوائم: دخول متتابع، وخروج بنعومة */
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.page .stack>*{animation:rise .55s var(--glide) both}
+.page .stack>*:nth-child(2){animation-delay:.05s}.page .stack>*:nth-child(3){animation-delay:.1s}.page .stack>*:nth-child(4){animation-delay:.15s}.page .stack>*:nth-child(5){animation-delay:.2s}.page .stack>*:nth-child(6){animation-delay:.25s}.page .stack>*:nth-child(n+7){animation-delay:.3s}
+.rail>*{animation:railIn .55s var(--glide) both}
+.rail>*:nth-child(2){animation-delay:.07s}.rail>*:nth-child(3){animation-delay:.14s}.rail>*:nth-child(4){animation-delay:.21s}.rail>*:nth-child(n+5){animation-delay:.26s}
+@keyframes railIn{from{opacity:0;transform:translateX(-26px) scale(.96)}to{opacity:1;transform:none}}
+.rail-item{flex:none;display:flex;max-width:340px;transition:max-width .42s var(--glide),margin .42s var(--glide)}
+.rail-item>.act{flex:none}
+.rail-item.leaving{animation:leave .82s var(--glide) forwards;pointer-events:none}
+@keyframes leave{0%{opacity:1;transform:none;max-width:340px;filter:none}22%{opacity:1;transform:scale(1.03);filter:drop-shadow(0 0 14px color-mix(in srgb,var(--credit) 70%,transparent))}60%{opacity:0;transform:translateY(-34px) scale(.86);max-width:340px}100%{opacity:0;transform:translateY(-34px) scale(.86);max-width:0;margin-inline-end:-10px}}
+.tl-i,.note,.shop-row,.fface,.pface,.d2-row{animation:rise .5s var(--glide) both}
+.tl-i:nth-child(2),.note:nth-child(2),.shop-row:nth-child(2),.fface:nth-child(2),.pface:nth-child(2){animation-delay:.04s}
+.tl-i:nth-child(3),.note:nth-child(3),.shop-row:nth-child(3),.fface:nth-child(3),.pface:nth-child(3){animation-delay:.08s}
+.tl-i:nth-child(4),.note:nth-child(4),.shop-row:nth-child(4),.fface:nth-child(4),.pface:nth-child(4){animation-delay:.12s}
+.tl-i:nth-child(n+5),.note:nth-child(n+5),.shop-row:nth-child(n+5),.fface:nth-child(n+5),.pface:nth-child(n+5){animation-delay:.16s}
+/* ٦) لحظة النجاح */
+.yay{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;pointer-events:none;animation:fade .25s ease-out}
+.yay::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,#0006,transparent 60%)}
+.yay-c{position:relative;width:108px;height:108px;border-radius:50%;background:var(--credit);color:#fff;display:grid;place-items:center;animation:yayPop .6s var(--spring) both,yayRing 1s .2s ease-out;box-shadow:0 20px 50px -12px #000a}
+.yay-p{stroke-dasharray:30;stroke-dashoffset:30;animation:yayDraw .45s .22s ease-out forwards}
+.yay b{position:relative;font-size:19px;font-weight:700;color:#fff;text-shadow:0 2px 12px #000c;animation:rise .45s .25s var(--glide) both}
+.yay.out{animation:fadeOut .35s ease-in forwards}
+@keyframes yayPop{0%{transform:scale(.3);opacity:0}100%{transform:scale(1);opacity:1}}
+@keyframes yayDraw{to{stroke-dashoffset:0}}
+@keyframes yayRing{from{box-shadow:0 0 0 0 color-mix(in srgb,var(--credit) 60%,transparent),0 20px 50px -12px #000a}to{box-shadow:0 0 0 34px transparent,0 20px 50px -12px #000a}}
+/* ٧) العنوان: يصغر ويثبت فوق بخلفية ضبابية */
+.top{position:sticky;top:0;z-index:15;transition:padding .35s var(--glide),background-color .35s,backdrop-filter .35s;margin-inline:-16px;padding-inline:16px}
+.top.compact{padding-block:6px;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);box-shadow:0 1px 0 var(--border)}
+.top h1{transition:font-size .35s var(--glide)}
+.top small{transition:opacity .25s,max-height .35s var(--glide);max-height:20px;overflow:hidden}
+.top .brand .logo{transition:width .35s var(--glide),height .35s var(--glide)}
+.top.compact h1{font-size:17px}
+.top.compact small{opacity:0;max-height:0;margin:0}
+.top.compact .brand .logo{width:32px;height:32px}
+/* ٨) السحب للتحديث */
+.ptr{position:fixed;top:calc(env(safe-area-inset-top) + 0px);left:50%;z-index:30;width:46px;height:46px;border-radius:50%;background:var(--surface);box-shadow:var(--shadow),0 0 0 1px var(--border);display:grid;place-items:center;pointer-events:none;transition:transform .25s var(--glide)}
+.ptr img{width:30px;height:30px;border-radius:9px;opacity:.6;transition:opacity .2s}
+.ptr.ready img{opacity:1}
+.ptr.busy img{animation:authSpin .8s linear infinite;opacity:1}
+@media (hover:none){.top .iconbtn[aria-label="تحديث"]{display:none}}
+/* ٩) التحميل: لمعة تمر على الأشكال */
+.skel *{background-size:200% 100%!important}
+.top.compact{padding-top:calc(env(safe-area-inset-top) + 6px)}
+html,body{overflow-x:clip}.app{overflow-x:clip}
+
+.rail-n{animation:navPop .45s var(--spring)}
