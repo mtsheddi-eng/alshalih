@@ -1206,3 +1206,10 @@ button:not(:disabled):active,.daw-card:active,.fund:active,.tl-i:active,.note.ta
 html,body{overflow-x:clip}.app{overflow-x:clip}
 
 .rail-n{animation:navPop .45s var(--spring)}
+/* سحب النافذة: تكمل نزولها من مكان إصبعك، وما ترجع لفوق ثم تنزل */
+.scrim.out .sheet.dragged{animation:none}
+.sheet{will-change:transform;touch-action:pan-y}
+.app.behind{will-change:transform}
+/* أثناء سحب النافذة: الصفحة ورا ترجع لحجمها مع إصبعك */
+.app.behind.dragging{transition:none;transform:scale(calc(.93 + .07 * var(--dp,0))) translateY(calc(14px - 14px * var(--dp,0)))}
+.scrim:has(.sheet[style*="translateY"]){transition:background-color .1s}
