@@ -1213,3 +1213,6 @@ html,body{overflow-x:clip}.app{overflow-x:clip}
 /* أثناء سحب النافذة: الصفحة ورا ترجع لحجمها مع إصبعك */
 .app.behind.dragging{transition:none;transform:scale(calc(.93 + .07 * var(--dp,0))) translateY(calc(14px - 14px * var(--dp,0)))}
 .scrim:has(.sheet[style*="translateY"]){transition:background-color .1s}
+.plan-h{display:flex;justify-content:space-between;align-items:center;padding:12px 16px 4px;font-size:13px;color:var(--mut,#7a7690)}.plan-h b{color:inherit;font-weight:700}
+.own-card{margin-bottom:12px}.own-card .btn{margin:0 14px 14px;width:calc(100% - 28px)}
+.own-done{display:flex;align-items:center;gap:12px;padding:14px 16px;margin-bottom:12px;border-radius:16px;background:rgba(46,160,110,.12);animation:rise .4s var(--spring)}.own-done small{display:block;opacity:.75;margin-top:2px}
