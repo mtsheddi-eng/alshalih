@@ -1270,10 +1270,17 @@ html,body{overflow-x:clip}.app{overflow-x:clip}
 .fk-v.rotv{display:flex;align-items:center;gap:10px}.fk-v.rotv>span:nth-child(2){font-size:22px;font-weight:700}
 .fk-pager{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:12px;margin-inline:-2px}.fk-pager::-webkit-scrollbar{display:none}
 .fk-page{flex:0 0 100%;scroll-snap-align:center;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:10px;align-content:start}
-.fk-page .card.fk{margin:0;padding:12px;text-align:start;display:flex;flex-direction:column;min-width:0;min-height:150px}
-.fk-page .card.fk h3{flex-direction:column;align-items:flex-start;gap:6px;font-size:15px}
-.fk-page .card.fk .fk-m{font-size:11.5px}.fk-page .card.fk .fk-m svg{display:none}
-.fk-page .fk-v{font-size:21px;margin-top:auto}.fk-page .fk-v .u{display:block;margin:2px 0 0;font-size:11.5px}
-.fk-page .fk-v.rotv{flex-wrap:wrap;gap:6px}.fk-page .fk-v.rotv>span:nth-child(2){font-size:18px}.fk-page .fk-v.rotv .u{flex-basis:100%}
-.fk-page .card.fk .sub{font-size:11.5px}
 .fk-dots{display:flex;justify-content:center;gap:6px;margin:2px 0 4px}.fk-dots i{width:6px;height:6px;border-radius:3px;background:var(--text-2);opacity:.35;transition:.2s}.fk-dots i.on{width:18px;opacity:1;background:var(--primary)}
+/* «يحتاج منك» مجمّعة: تنفتح وتنطوي بحركة ناعمة (الحركة تشتغل حتى لو الجوال مقلّل الحركة، عن قصد) */
+.act-stack{position:relative;transition:height .5s var(--glide);-webkit-tap-highlight-color:transparent}
+.act-stack:not(.open){cursor:pointer}
+.stk-pos{position:absolute;inset-inline:0;top:0;transform-origin:top center;transition:transform .5s var(--glide),opacity .4s var(--glide)}
+.stk-in{animation:railIn .45s var(--glide) both}
+.stk-in .act{width:100%}
+.stk-in.leaving{animation:leave .82s var(--glide) forwards;pointer-events:none}
+.act-lines{display:flex;flex-direction:column;gap:5px;margin:8px 0 2px;padding:8px 10px;border-radius:12px;background:color-mix(in srgb,var(--text) 5%,transparent)}
+.act-ln{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13.5px;font-weight:600}
+.act-ln .act-late{margin-inline-start:6px}
+.act-stack.open .stk-in .act{animation:none}
+.fk-page.hm .fund{width:auto;min-width:0;max-width:none;flex:none;min-height:104px;margin:0;box-sizing:border-box}
+.fk-page.hm .fund .st{white-space:normal}
