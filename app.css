@@ -1239,3 +1239,6 @@ html,body{overflow-x:clip}.app{overflow-x:clip}
 .tl-hero .dv-dbx{min-width:50px;padding:4px 9px;border-radius:12px}.tl-hero .dv-dbx b{font-size:19px}.tl-hero .dv-dbx span{font-size:11px}
 .tl-hero .dv-hm{margin-top:0}
 .tl-hero{padding:14px 16px 16px}
+.dc-cd.dt{background:#FFBA91;color:#2B2050;min-width:54px}.dc-cd.dt b{font-size:22px}.dc-cd.dt span{opacity:.8}
+.daw-card.mine .dc-cd.dt{background:#2B2050;color:#FFBA91}
+:root[data-theme=dark]{--text-2:#C2BAD4}
