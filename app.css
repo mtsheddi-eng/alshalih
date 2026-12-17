@@ -1246,3 +1246,8 @@ html,body{overflow-x:clip}.app{overflow-x:clip}
 .rot-row{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:12px;background:var(--surface-2,#ffffff0d)}
 .rot-n{min-width:22px;height:22px;border-radius:11px;background:var(--fill-ghost-hover,#ffffff1a);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700}
 .rot-m{font-size:12.5px;color:var(--text-2)}
+.icopick{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:6px 0}
+.icopick button{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 2px;border-radius:12px;background:var(--fill-ghost-hover,#ffffff14);color:var(--text-2);font-size:11.5px;border:1.5px solid transparent}
+.icopick button.on{border-color:var(--accent,#a89ae0);color:var(--text-1,#fff);background:var(--fill-ghost-selected,#ffffff24)}
+.rot-banner{margin-top:12px;background:var(--bg-success,#5dcaa51f)}
+.rot-banner .row{display:flex;align-items:center;gap:10px}.rot-banner b{font-size:14px}
