@@ -1251,3 +1251,20 @@ html,body{overflow-x:clip}.app{overflow-x:clip}
 .icopick button.on{border-color:var(--accent,#a89ae0);color:var(--text-1,#fff);background:var(--fill-ghost-selected,#ffffff24)}
 .rot-banner{margin-top:12px;background:var(--bg-success,#5dcaa51f)}
 .rot-banner .row{display:flex;align-items:center;gap:10px}.rot-banner b{font-size:14px}
+.fhero.rot .rot-main{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:6px 0 2px}
+.rot-mon{font-size:30px;font-weight:700;line-height:1.1}
+.rot-av{position:relative;background:none;border:0;padding:0;flex:none}
+.av.xl{width:72px;height:72px;font-size:26px}.av.xs{width:26px;height:26px;font-size:11px}.av.sm{width:34px;height:34px;font-size:13px}
+.av.rot-paid{box-shadow:0 0 0 3px #5DCAA5}.av.rot-unpaid,.av.rot-upcoming{box-shadow:0 0 0 3px #FFBA91}
+.av.xs.rot-paid,.av.xs.rot-unpaid,.av.xs.rot-upcoming,.av.sm.rot-paid,.av.sm.rot-unpaid,.av.sm.rot-upcoming{box-shadow:none}
+.rot-bd{position:absolute;bottom:-2px;left:-2px;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#FFBA91;color:#412402;border:2px solid #4f3a2f}
+.rot-bd.paid{background:#5DCAA5;color:#04342C}
+.rot-next{display:flex;align-items:center;gap:8px;background:#00000030;border-radius:12px;padding:6px 10px;font-size:12.5px;margin-top:8px;width:fit-content}
+.rot-mine{margin-top:8px;font-size:13px;font-weight:600;color:#FFBA91}
+.rot-list2{display:flex;flex-direction:column;gap:4px;margin-top:6px}
+.rot-r2{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:12px;background:#00000026;font-size:13.5px}
+.rot-r2.me{background:#FFBA9133}.rot-m2{min-width:58px;font-weight:600}.rot-you{color:#FFBA91;font-weight:600}
+.rot-st{font-size:12px;padding:2px 8px;border-radius:10px;background:#FFBA91;color:#412402}.rot-st.paid{background:#5DCAA5;color:#04342C}.rot-st.upcoming{background:#ffffff26;color:#fff}.rot-st.late{background:#E24B4A;color:#fff}
+.rot-cash{display:flex;justify-content:space-between;border-top:1px solid #ffffff22;margin-top:10px;padding-top:8px;font-size:12.5px;color:#cdbfb4}
+.fund .v.rotv{display:flex;align-items:center;gap:8px;font-size:20px}
+.fk-v.rotv{display:flex;align-items:center;gap:10px}.fk-v.rotv>span:nth-child(2){font-size:22px;font-weight:700}
