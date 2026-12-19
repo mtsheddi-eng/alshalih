@@ -1284,3 +1284,10 @@ html,body{overflow-x:clip}.app{overflow-x:clip}
 .act-stack.open .stk-in .act{animation:none}
 .fk-page.hm .fund{width:auto;min-width:0;max-width:none;flex:none;min-height:104px;margin:0;box-sizing:border-box}
 .fk-page.hm .fund .st{white-space:normal}
+
+/* اختصار الألعاب في رأس الرئيسية، بدون بطاقة أو شرح. */
+.top .iconbtn.games-entry{width:61px;height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;flex:none;padding:0;font-size:10px;font-weight:600;line-height:1.2;white-space:nowrap}
+.top .games-entry svg{width:19px;height:19px;flex:none}
+.top .games-entry[aria-busy="true"]{opacity:.6}
+.top:has(.games-entry) .brand,.top:has(.games-entry) .brand>div{min-width:0}
+.top:has(.games-entry) .brand .logo,.top:has(.games-entry)>div:last-child{flex:none}
