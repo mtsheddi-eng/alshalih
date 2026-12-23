@@ -1383,3 +1383,30 @@ select.input{appearance:none;-webkit-appearance:none;padding-inline-end:38px;bac
 .slot-hero{margin-bottom:12px}
 .panel-top{scroll-margin-top:62px}
 @media (max-width:370px){.shop-list.rows .shop-row{gap:8px;padding:10px}.shop-list.rows .sr-b{padding:0 9px;font-size:12px}.shop-list.rows .qstep{transform:scale(.88);transform-origin:right center}}
+
+/* شريط الدلّة: «جاي / ما أقدر» */
+.dl{position:relative;z-index:2;height:66px;border-radius:33px;margin-top:14px;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;color:#F5F2FB;background:linear-gradient(#1C1535,#2A2050);box-shadow:inset 0 2px 7px #0009,inset 0 0 0 1px #ffffff12,0 1px 0 #ffffff1c;pointer-events:auto}
+.dl .rs-b,.dl .rs-b.y,.dl .rs-b:active{position:absolute;top:0;bottom:0;width:calc(50% - 36px);padding:0;margin:0;background:none;color:inherit;display:flex;align-items:center;justify-content:center;gap:9px;font-size:15.5px;font-weight:600;border-radius:33px;transform:none;transition:none;opacity:1}
+.dl .rs-b.y{right:0}.dl .rs-b.n{left:0}.dl .rs-b:disabled{pointer-events:none}
+.dl-sh{line-height:2;background:linear-gradient(90deg,#B4A7DE 35%,#fff 50%,#B4A7DE 65%) 0/260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:dlSh 3.2s linear infinite}.dl .n .dl-sh{animation-direction:reverse}
+.dl-cv{display:flex;direction:ltr;color:#8FE6C0}.dl .n .dl-cv{color:#FFB0B9;transform:scaleX(-1)}
+.dl-cv svg{margin:0 -3px;opacity:.25;animation:dlCv 1.5s infinite}.dl-cv svg:nth-child(2){animation-delay:.16s}.dl-cv svg:nth-child(3){animation-delay:.32s}
+.dl.yes .dl-sh,.dl.no .dl-sh,.dl.yes .dl-cv svg,.dl.no .dl-cv svg{animation-play-state:paused}
+.dl-f{position:absolute;inset:0;pointer-events:none;clip-path:circle(0 at 50% 50%)}.dl-f.y{background:linear-gradient(100deg,#125C44,#24996F)}.dl-f.n{background:linear-gradient(260deg,#6E2C3C,#A94C59)}
+.dl-f::after{content:'';position:absolute;inset:0;border-radius:33px;box-shadow:inset 0 2px 6px #0005,inset 0 -1px 0 #ffffff2e}
+.dl-m{position:absolute;top:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .35s .12s,transform .5s var(--spring) .12s}
+.dl-m b{font-size:16px;font-weight:700;line-height:1.5}.dl-m small{font-size:12px;opacity:.85;line-height:1.4}
+.dl-m.y{right:66px;left:14px;transform:translateX(16px)}.dl-m.n{left:66px;right:14px;transform:translateX(-16px)}.dl-m.on{opacity:1;transform:none}
+.dl-k{position:absolute;top:5px;left:50%;width:56px;height:56px;margin-left:-28px;border-radius:50%;cursor:grab;background:radial-gradient(circle at 35% 25%,#fff,#EFE9FB 55%,#CFC3EC);box-shadow:0 6px 16px -3px #000a,0 0 0 1px #ffffff80,inset 0 -3px 6px #7B69C440}
+.dl-k svg{position:absolute;inset:7px;width:42px;height:42px}
+.dl.yes .dl-k{animation:dlY .7s ease-out}.dl.no .dl-k{animation:dlN .7s ease-out}
+.dl-st{opacity:0;stroke-dasharray:3 20}.dl.yes .dl-st{animation:dlSt 1.9s ease-out infinite}.dl.yes .dl-st.b{animation-delay:.7s}
+@keyframes dlSh{from{background-position:130% 0}to{background-position:-130% 0}}
+@keyframes dlCv{0%,70%,100%{opacity:.22}30%{opacity:1}}
+@keyframes dlSt{0%{opacity:0;transform:translateY(3px)}35%{opacity:.95;stroke-dasharray:9 20}100%{opacity:0;transform:translateY(-4px);stroke-dasharray:9 20}}
+@keyframes dlY{0%{box-shadow:0 0 0 0 #7CF0BD99}100%{box-shadow:0 0 0 26px #7CF0BD00}}
+@keyframes dlN{0%{box-shadow:0 0 0 0 #FFB3BC88}100%{box-shadow:0 0 0 22px #FFB3BC00}}
+.dc-k,.dv-kk{display:inline-flex;align-items:center;gap:6px}.dc-k svg,.dv-kk svg,.tag.daw svg,.daw-link svg:first-child{flex:none}
+.dc-cd b svg{display:block;margin:0 auto}.rsvp.sum svg{flex:none}
+@media (max-width:370px){.dl .rs-b,.dl .rs-b.y{font-size:14px;gap:6px}.dl-m b{font-size:14.5px}}
+.daw-card>.dl,.dv-hero>.dl,.daw-card.mine>.dl{pointer-events:auto;position:relative;z-index:2}
