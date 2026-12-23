@@ -1291,3 +1291,32 @@ html,body{overflow-x:clip}.app{overflow-x:clip}
 .top .games-entry[aria-busy="true"]{opacity:.6}
 .top:has(.games-entry) .brand,.top:has(.games-entry) .brand>div{min-width:0}
 .top:has(.games-entry) .brand .logo,.top:has(.games-entry)>div:last-child{flex:none}
+
+/* مراجعة ما قبل الإطلاق */
+/* شارة «متأخرة» عنصر مستقل: وإلا آخر حرف قبلها ينكتب موصول فيها (العامـ) */
+.act-late{display:inline-block}
+.act-lines{margin-bottom:10px}
+/* رف الصناديق: محاذي لباقي البطاقات والظل ما ينقص */
+.fk-pager{margin:-4px -16px -14px;padding:4px 16px 18px;gap:32px;scroll-padding-inline:16px}
+.fk-page{scroll-snap-align:start}
+.stk-more{display:flex;align-items:center;justify-content:center;gap:5px;margin:2px auto 0;padding:6px 14px;min-height:36px;border:0;background:none;color:var(--text-2);font-size:13px;font-weight:600}
+.stk-more svg{transition:transform .4s var(--glide)}.stk-more svg.rot{transform:rotate(180deg)}
+/* قطّة التدوير في الوضع الفاتح: النص البرتقالي كان يختفي على خلفية برتقالية */
+.rot-mine,.rot-you{color:#5A2408}
+:root[data-theme=dark] .rot-mine,:root[data-theme=dark] .rot-you{color:#FFBA91}
+:root:not([data-theme=dark]) .rot-r2{background:#ffffff4d}
+:root:not([data-theme=dark]) .rot-r2.me{background:#fff;box-shadow:0 0 0 2px #B4511F}
+:root:not([data-theme=dark]) .rot-next{background:#ffffff4d}
+:root:not([data-theme=dark]) .rot-st.upcoming{background:#5A24081f;color:#5A2408}
+:root:not([data-theme=dark]) .rot-cash{border-top-color:#5A240833;color:#5A2408}
+.fhero.rot .more{margin-top:12px}
+.rot-main .rot-av{margin-top:8px}
+/* صورة صاحب الإشعار كانت تطلع برا البطاقة */
+.note .ni.who{width:42px;height:42px;padding:0;margin:0;display:block}
+select.input{appearance:none;-webkit-appearance:none;padding-inline-end:38px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%238B7FB0' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:left 14px center}
+.mfacts{display:flex;flex-direction:column;align-items:center;gap:14px;margin-bottom:14px}
+.mf-av{width:92px;height:92px;font-size:34px;animation:rise .5s var(--glide) both}
+.mf-list{width:100%;margin:0;padding:4px 16px;animation:rise .5s var(--glide) .06s both}
+.mf-r{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;font-size:14.5px}
+.mf-r+.mf-r{border-top:1px solid var(--border)}.mf-r>span{color:var(--text-2)}.mf-r b.dg{color:var(--danger)}.mf-r b.cr{color:var(--credit,#1F7A4F)}
+.amt-in.fit{cursor:text;gap:4px}.amt-in.fit .input.money{flex:0 1 auto;min-width:0;transition:width .18s var(--glide)}
