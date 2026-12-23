@@ -1372,3 +1372,14 @@ select.input{appearance:none;-webkit-appearance:none;padding-inline-end:38px;bac
 @media (max-width:370px){.fr-n{font-size:10.5px}}
 .fr-n{white-space:normal;text-align:center;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.45}
 .frow{align-items:start}.frow>button{justify-content:flex-start}
+
+/* مراجعة الإطلاق ٢ */
+.fhero .linkbtn{color:#fff}.fhero.rent .linkbtn,.fhero.special .linkbtn{color:#5A2408}:root[data-theme=dark] .fhero .linkbtn{color:#CDBFF5}:root[data-theme=dark] .fhero.rent .linkbtn,:root[data-theme=dark] .fhero.special .linkbtn{color:#FFCFB0}
+:root:not([data-theme=dark]) .fhero:not(.rent):not(.special) .more{background:#ffffff26;color:#fff}
+:root:not([data-theme=dark]) .fhero.rent .more,:root:not([data-theme=dark]) .fhero.special .more{color:#5A2408}
+:root[data-theme=dark] .badge{color:#2B1210}
+:root[data-theme=dark] .sheet h2{background:#1A1524}
+.own-card .btn{margin:10px 0 0;width:100%}
+.slot-hero{margin-bottom:12px}
+.panel-top{scroll-margin-top:62px}
+@media (max-width:370px){.shop-list.rows .shop-row{gap:8px;padding:10px}.shop-list.rows .sr-b{padding:0 9px;font-size:12px}.shop-list.rows .qstep{transform:scale(.88);transform-origin:right center}}
