@@ -17,9 +17,9 @@
   if(typeof stillCurrent!=='function'||!stillCurrent()||!identity||typeof identity.name!=='string'||!identity.name.trim()||root.navigator?.onLine===false)throw Error('identity');
   const name=identity.name.replace(/[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069]/g,'').trim().replace(/\s+/g,' ').slice(0,24);
   if(name.length<2)throw Error('name');
-  const body={name};if(identity.photo)body.photo=await sealPhoto(identity.photo);
+  const body={name};if(identity.photo)try{body.photo=await sealPhoto(identity.photo)}catch{}
   if(!stillCurrent())throw Error('identity');
-  const controller=new AbortController(),timer=root.setTimeout(()=>controller.abort(),7500);
+  const controller=new AbortController(),timer=root.setTimeout(()=>controller.abort(),20000);
   try{
    const res=await root.fetch(origin+'/api/chalet-identity/ticket',{method:'POST',credentials:'omit',cache:'no-store',mode:'cors',referrerPolicy:'no-referrer',headers:{'Content-Type':'application/json'},signal:controller.signal,body:JSON.stringify(body)});
    if(!res.ok)throw Error('ticket');
