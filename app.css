@@ -1339,3 +1339,8 @@ html.big{font-size:1.125rem}
 .dv-hero.mine .dv-dbx.t,.dv-hero.mine .dv-dbx.c{background:#fff;color:#0C5C55}
 /* أكثر إجراءين استخدامًا للمسؤول: أكبر */
 .actgrid button:nth-child(-n+2){min-height:62px;font-size:1rem;font-weight:700;background:var(--primary-soft)}
+/* فحص الحسابات (للمدير) */
+.offline.hl-bad{width:100%;border:0;font:inherit;font-size:0.875rem;font-weight:600;background:var(--danger-soft);color:var(--danger)}
+.hl .mi.good{background:var(--credit-soft);color:var(--credit)}.hl .mi.bad{background:var(--danger-soft);color:var(--danger)}
+.hl-e{flex-basis:100%;background:var(--danger-soft);color:var(--danger);border-radius:14px;padding:10px 12px;font-size:0.875rem;font-weight:600}
+.hl-e p{margin:6px 0 10px;color:var(--text);font-weight:400;font-size:0.8125rem;line-height:1.6}
