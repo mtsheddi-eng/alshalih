@@ -1178,12 +1178,6 @@ html,body{overflow-x:clip}.app{overflow-x:clip}
 .stk-in.leaving{animation:leave .82s var(--glide) forwards;pointer-events:none}
 .act-stack.open .stk-in .act{animation:none}
 
-/* اختصار الألعاب في رأس الرئيسية، بدون بطاقة أو شرح. */
-.top .iconbtn.games-entry{width:61px;height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;flex:none;padding:0;font-size:0.6875rem;font-weight:600;line-height:1.2;white-space:nowrap}
-.top .games-entry svg{width:19px;height:19px;flex:none}
-.top .games-entry[aria-busy="true"]{opacity:.6}
-.top:has(.games-entry) .brand,.top:has(.games-entry) .brand>div{min-width:0}
-.top:has(.games-entry) .brand .logo,.top:has(.games-entry)>div:last-child{flex:none}
 
 /* مراجعة ما قبل الإطلاق */
 /* شارة «متأخرة» عنصر مستقل: وإلا آخر حرف قبلها ينكتب موصول فيها (العامـ) */
@@ -1255,7 +1249,6 @@ select.input{appearance:none;-webkit-appearance:none;padding-inline-end:38px;bac
 .shop-form{animation:rise .45s var(--glide) both}
 .row.wt{flex-wrap:wrap}.wt-a{display:flex;align-items:center;gap:4px;flex:none}.wt-s{flex-basis:100%;display:flex;gap:8px;animation:rise .35s var(--glide) both}
 .row.wt>.grow{flex:1 1 0}
-@media (max-width:370px){.top .iconbtn.games-entry{width:38px}.top .games-entry span{display:none}}
 .tile .t-sub{line-height:1.75;margin-bottom:-3px}
 .frow:not(.more){grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
 .fr-n{font-size:0.75rem;letter-spacing:-.1px}
