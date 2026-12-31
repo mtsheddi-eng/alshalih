@@ -1337,3 +1337,14 @@ html.big{font-size:1.125rem}
 .hl .mi.good{background:var(--credit-soft);color:var(--credit)}.hl .mi.bad{background:var(--danger-soft);color:var(--danger)}
 .hl-e{flex-basis:100%;background:var(--danger-soft);color:var(--danger);border-radius:14px;padding:10px 12px;font-size:0.875rem;font-weight:600}
 .hl-e p{margin:6px 0 10px;color:var(--text);font-weight:400;font-size:0.8125rem;line-height:1.6}
+
+/* تلميح في مكانه */
+.tip{display:grid;grid-template-rows:1fr;animation:tipIn .5s var(--spring) .5s both;position:relative;z-index:2}
+.tip.out{animation:tipOut .28s ease-in both}
+.tip-b{position:relative;min-height:44px;width:100%;display:flex;align-items:center;gap:10px;border:0;border-radius:14px;padding:9px 14px;background:#FFC79F;color:#3a1c10;font:inherit;font-size:0.875rem;font-weight:700;line-height:1.45;text-align:start;box-shadow:0 10px 22px -12px #0008;animation:tipNod 2.6s ease-in-out 1.2s infinite}
+.tip-b span{flex:1}.tip-b svg{flex:none;opacity:.6}
+.tip-b i{position:absolute;top:-6px;inset-inline-start:var(--ax);width:14px;height:14px;margin-inline-start:-7px;background:inherit;border-radius:4px 0 0 0;transform:rotate(45deg)}
+.daw-card .tip{margin-top:12px}.shop-list .tip{margin:2px 0 8px}
+@keyframes tipIn{from{opacity:0;transform:translateY(-10px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes tipOut{to{opacity:0;transform:translateY(-8px) scale(.95)}}
+@keyframes tipNod{0%,70%,100%{transform:none}80%{transform:translateY(-4px)}90%{transform:translateY(1px)}}
