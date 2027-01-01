@@ -1,4 +1,4 @@
-const C='alshalih-2027-01-01T13:37:37.519Z',KEEP=[C,'alshalih-photos'];const SHELL=['./','app.js','app.css','manifest.webmanifest',...["fonts/ruqaa-ar.woff2","fonts/readex-ar.woff2","fonts/readex-la.woff2"]];
+const C='alshalih-2027-01-01T13:40:48.714Z',KEEP=[C,'alshalih-photos'];const SHELL=['./','app.js','app.css','manifest.webmanifest',...["fonts/ruqaa-ar.woff2","fonts/readex-ar.woff2","fonts/readex-la.woff2"]];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(SHELL.map(u=>new Request(u,{cache:'reload'})))))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>!KEEP.includes(x)).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 // يفتح من الذاكرة فورًا. التحديث عبر إصدار جديد من هذا الملف أو زر التحديث (version.json).
