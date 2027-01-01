@@ -1450,3 +1450,6 @@ html[data-tab=home]{background-color:#0D3035}html[data-tab=daf]{background-color
 .updp{position:fixed;z-index:19;left:50%;translate:-50% 0;bottom:calc(max(var(--sab) - 8px,0px) + 92px);background:var(--gold);color:#2B1A02;border:0;border-radius:22px;min-height:44px;padding:0 18px;font:600 15px Rdx,Ryl;display:inline-flex;align-items:center;gap:8px;box-shadow:0 10px 26px #0008;white-space:nowrap}
 /* الصفحة تتلاشى قبل القائمة العائمة: ما يبان كلام حولها ولا تحتها */
 .nav3::before{content:"";position:absolute;z-index:-1;pointer-events:none;inset-inline:0;top:-34px;bottom:calc(-1*(max(var(--sab) - 8px,0px) + 14px));--fd:var(--bg);background:linear-gradient(to bottom,transparent,var(--fd) 44px)}html[data-tab=home] .nav3::before{--fd:#092529}.updp{z-index:21}
+
+/* الدفتر: سطر القطّة المسددة مشطوب خفيف بدون ختم، وسطر واحد إذا كل شي صفر */
+.cut.sl .lb0{padding-inline-end:0}.cut.sl:after{top:22px;height:2px;opacity:.75;animation:none}.cut.sl .am small{color:var(--own)}.zr{display:flex;align-items:center;gap:10px;font-size:1.875rem;padding:20px 0 12px}.zr svg{color:var(--own);flex:none}
