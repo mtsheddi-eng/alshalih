@@ -1481,3 +1481,8 @@ html[data-tab=group],html[data-tab=group] body{background-color:var(--hdr)}html[
 .rc-h>span.av{flex:none}.mj-c{width:100%;border:0;background:none;color:#C5D8DB;font:500 15px Rdx,Ryl;min-height:46px;display:flex;align-items:center;justify-content:center;gap:6px;margin-bottom:6px}
 .fhero,.dv-hero{background:radial-gradient(120% 130% at 50% 10%,var(--glow),var(--floor) 75%)!important}
 @media(max-width:350px){.cm-rug{scale:.9}.cm-m>b{font-size:4rem}}
+/* إغلاق النوافذ: نزلة وحدة ناعمة. الصفحة ورا ما تتحرك ولا تتصغّر، بس يرجع لها نورها */
+.app,.app.behind,.app.behind.dragging{transform:none;transition:none;border-radius:0;overflow:visible;will-change:auto}
+.scrim:before{content:"";position:absolute;inset-inline:0;top:100%;height:100vh;background:inherit;pointer-events:none}
+@keyframes sheetOut{to{transform:translate3d(0,106%,0)}}
+.scrim.out{animation:scrimOut .34s linear forwards}.scrim.out .sheet{animation:sheetOut .36s cubic-bezier(.36,.12,.28,1) forwards}.scrim.out .sheet.dragged{animation:none}
